@@ -21,11 +21,11 @@
             ],
             "tsConfig": "tsconfig.app.json",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
-            ],
+  { "glob": "**/*", "input": "public" },
+  "src/favicon.ico",
+  "src/assets",
+  "src/app/users.json"  
+],
             "styles": [
               "src/styles.css"
             ],

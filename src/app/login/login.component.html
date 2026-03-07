@@ -1,0 +1,11 @@
+<h2>login page</h2>
+
+
+
+<input placeholder="Enter your email id" [(ngModel)]="email">
+<input placeholder="Enter yout password" type="password" [(ngModel)]="password">
+
+
+<button (click)="login()">login</button>
+
+<p style="color: red;" *ngIf="error">invalid Credential</p>
